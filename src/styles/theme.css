@@ -1,0 +1,12 @@
+:root {
+  --bg: #F4F7F1; --surface: #FFFFFF; --ink: #0B1F16; --mute: #4B6355;
+  --line: #D5E0D2; --brand: #16794F; --brand-ink: #FFFFFF; --accent: #E8A91E;
+  --danger: #C43D3D; --success: #1F8A5B; --glow: rgba(22, 121, 79, 0.18);
+  --font-display: "Unbounded", system-ui, sans-serif; --font-body: "Figtree", system-ui, sans-serif;
+  --radius: 16px;
+}
+[data-theme="dark"] {
+  --bg: #06150F; --surface: #0B2A1E; --ink: #E6F0E8; --mute: #8FAA9A;
+  --line: #1B4A35; --brand: #7FE0B0; --brand-ink: #06150F; --accent: #F5C451;
+  --danger: #F08A8A; --success: #7FE0B0; --glow: rgba(127, 224, 176, 0.16);
+}
