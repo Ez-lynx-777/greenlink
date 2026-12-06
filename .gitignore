@@ -28,3 +28,4 @@ api/.env
 .env.*.local
 api/.env
 api/*.json
+.vercel
